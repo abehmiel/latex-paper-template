@@ -1,0 +1,109 @@
+% Main document for scientific paper
+% Target venue: Education journal (TBD)
+%
+% To apply journal style:
+% 1. Download .cls and .bst files from venue
+% 2. Place in root directory
+% 3. Update \documentclass and \bibliographystyle below
+
+\documentclass[12pt]{article}
+
+% Load shared preamble
+\input{preamble}
+
+% === Document metadata ===
+\title{Title of the Paper}
+
+\author{
+    Author One\thanks{Affiliation One. Email: author1@example.edu} \and
+    Author Two\thanks{Affiliation Two. Email: author2@example.edu}
+}
+
+\date{\today}
+
+% ============================================================================
+\begin{document}
+
+\maketitle
+
+% === Abstract ===
+\begin{abstract}
+This paper presents [brief description of the research]. We investigate [research question] using [methodology]. Our findings indicate [key results]. These results have implications for [broader impact in education].
+\end{abstract}
+
+\textbf{Keywords:} keyword1, keyword2, keyword3
+
+% === Main body ===
+\section{Introduction}
+\label{sec:introduction}
+
+% Introduce the problem and research context
+
+
+\section{Related Work}
+\label{sec:related-work}
+
+% Review of relevant literature
+
+
+\section{Methods}
+\label{sec:methods}
+
+% Description of methodology, participants, data collection
+
+
+\section{Results}
+\label{sec:results}
+
+% Present findings
+
+% Example figure inclusion:
+% \begin{figure}[htbp]
+%     \centering
+%     \includegraphics[width=0.8\textwidth]{example_figure.pdf}
+%     \caption{Description of the figure.}
+%     \label{fig:example}
+% \end{figure}
+
+% Example table:
+% \begin{table}[htbp]
+%     \centering
+%     \caption{Description of the table.}
+%     \label{tab:example}
+%     \begin{tabular}{lcc}
+%         \toprule
+%         Category & Metric 1 & Metric 2 \\
+%         \midrule
+%         Group A & 0.85 & 0.72 \\
+%         Group B & 0.91 & 0.68 \\
+%         \bottomrule
+%     \end{tabular}
+% \end{table}
+
+
+\section{Discussion}
+\label{sec:discussion}
+
+% Interpret results, limitations, implications
+
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+% Summary and future directions
+
+
+% === Acknowledgments ===
+% \section*{Acknowledgments}
+% We thank...
+
+% === References ===
+\bibliographystyle{plainnat}  % Change to venue-specific style as needed
+\bibliography{references}
+
+% === Appendices (if needed) ===
+% \appendix
+% \section{Supplementary Materials}
+% \label{sec:appendix}
+
+\end{document}

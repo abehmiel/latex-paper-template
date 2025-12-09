@@ -1,0 +1,46 @@
+% Preamble - Shared packages and macros
+% Load this file in main.tex with \input{preamble}
+
+% === Typography and encoding ===
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+
+% === Math ===
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+
+% === Graphics and figures ===
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+\usepackage{subcaption}
+\usepackage{float}
+
+% === Tables ===
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+
+% === Colors and hyperlinks ===
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+% === Citations ===
+% Note: natbib is common for education journals; adjust if venue requires different style
+\usepackage[round,sort&compress]{natbib}
+
+% === Misc utilities ===
+\usepackage{enumitem}
+\usepackage{xspace}
+
+% === Custom macros ===
+% Add project-specific macros here
+\newcommand{\eg}{e.g.,\xspace}
+\newcommand{\ie}{i.e.,\xspace}
+\newcommand{\etal}{et~al.\xspace}
+
+% === Theorem environments (if needed) ===
+% \newtheorem{theorem}{Theorem}
+% \newtheorem{lemma}{Lemma}
+% \newtheorem{definition}{Definition}
